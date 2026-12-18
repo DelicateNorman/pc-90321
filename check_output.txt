@@ -1,0 +1,6 @@
+64 vertices. Distinct relabeled tight faces: 36, 72, 576. Exhaustiveness uses [7,8].
+Both I3322 gaps from rational projector entries: 9/1517; nine-qubit extension weight 81/82.
+720 direct Born expansions and positivity comparisons; 600 inside unit ball; 180 total budgets.
+112 positivity-boundary reductions: equal nonnegative gains and pure endpoints.
+72 channel/PPT tests: covariance, third direction, Choi expansion and global distance.
+120 rounded menus of 1 to 4 outcomes; PSD, completeness and error bounds OK.
